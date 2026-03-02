@@ -1,0 +1,25 @@
+{
+  "name": "anton-skills",
+  "version": "1.0.0",
+  "description": "Skills repository for the Anton Claude Agent SDK integration",
+  "main": "lib/loader.js",
+  "exports": {
+    ".": "./lib/loader.js",
+    "./skills/*": "./skills/*/skill.json"
+  },
+  "scripts": {
+    "validate": "node lib/validate.js",
+    "list": "node -e \"const l = require('./lib/loader'); console.log(l.loadAllSkills().map(s => s.manifest.name).join('\\n'))\""
+  },
+  "keywords": [
+    "claude",
+    "agent",
+    "skills",
+    "anthropic",
+    "vercel-sandbox"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ajv": "^8.17.1"
+  }
+}

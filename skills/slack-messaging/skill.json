@@ -1,0 +1,19 @@
+{
+  "name": "slack-messaging",
+  "description": "Send and manage Slack messages, channels, and threads via the Slack Web API",
+  "version": "1.0.0",
+  "dependencies": {
+    "@slack/web-api": "^7.0.0"
+  },
+  "env": [
+    {
+      "name": "SLACK_BOT_TOKEN",
+      "required": true,
+      "description": "Slack Bot User OAuth Token (xoxb-...)"
+    }
+  ],
+  "tools": [
+    "tools/send-message.js",
+    "tools/list-channels.js"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "code-transform",
+  "description": "Perform AST-based JavaScript and TypeScript code transformations using jscodeshift",
+  "version": "1.0.0",
+  "dependencies": {
+    "jscodeshift": "^17.1.0"
+  },
+  "env": [],
+  "tools": [
+    "tools/run-transform.js"
+  ]
+}
